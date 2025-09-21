@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button  onclick="abc(event)">venkat</button>
+    <button onclick="abc(event)">avinash</button>
+    <button onclick="abc(event)">anaya</button>
+    <button onclick="abc(event)">sudhakar</button>
+    <button onclick="abc(event)">ramu</button>
+</body>
+ 
+      <script>
+        function abc(ev){
+            console.dir(ev.target.innerText);
+           var x =  ev.target
+           x.style.color = 'red'
+        }
+
+
+      </script>
+
+
+</html>

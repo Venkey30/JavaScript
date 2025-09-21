@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="d1">0:0</h1>
+    <button onclick="sp()">Start/Pause</button>
+    <button onclick="sr()">Stop/Reset</button>
+    <script>
+        var flag = 'pause';
+        var t = 0;
+        var ref = null
+        function sp(){
+            if(flag === 'pause'){
+                flag = 'start';
+                ref = setInterval(function(){
+             var s = parseInt(t / 10);
+             document.getElementById("d1").innerText = s + ":"  + t;
+             t++;
+        },100)
+    }
+          else{
+            flag = 'pause';
+            clearInterval(ref)
+          }
+
+    }
+    function sr(){
+        flag = 'pause';
+        t=0;
+        document.getElementById("d1").innerText = 0 + ":"  + 0;
+        clearInterval(ref)
+    }
+
+    </script>
+</body>
+</html>

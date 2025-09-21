@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Page with Selectors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Savate:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+
+  <style>
+
+    /* Example for universal selector */
+    /* *{
+        color: rgb(82, 5, 153);
+        font-family: 'Roboto';
+        margin: 0px;
+        padding: 0px;
+    } */
+
+    /* Example for attribute selector */
+    *{
+        font-family: 'Roboto';
+    }
+    h1[title]{
+        color: red;
+    }
+
+    h1[title = "MERN MEAN PAYTHON"] {
+        color: brown;
+    }
+
+    /* Example for psudo class. Color will change when we move the mouse */
+    h2:hover{
+        color: aqua;
+    }
+    a:link{
+        color:green;
+    }
+    a:visited{
+        color: rgb(233, 6, 138);
+    }
+    /* tr:first-child{
+        background-color: aquamarine;
+    }
+    tr:last-child{
+        background-color: rgb(240, 129, 129);
+    }
+    tr:nth-child(2n){
+        background-color: rgb(185, 185, 247);
+    }
+    tr:nth-child(2n+1){
+        background-color: rgb(206, 245, 148);
+    } */
+/* if we put classes in : is called psudo classes */
+    tr:nth-child(3n){
+        background-color:rgb(250, 109, 109);
+    }
+    /* tr:nth-child(3n+1){
+        background-color: rgb(245, 93, 187);
+    } */
+    tr:nth-child(3n+2){
+        background-color: rgb(177, 5, 162);
+    }
+    /* If we put elements in :: is knows as psudo elements */
+    .abc::first-letter{
+        font-size: 2em;
+    }
+     .abc::first-line{
+        color: aquamarine;
+    }
+    thead 
+        tr{
+        background-color: white !important;
+        color: black;
+        font-weight: bold;
+    }
+
+    #d1{
+        color: red;
+    }
+    #d1>h2{
+        background-color: darkblue;
+    }
+    /* #dd~h4{
+        color: rgb(148, 7, 113);
+    } */
+    #dd+h4{
+        color: rgb(148, 7, 113);
+    }
+
+
+  </style>
+</head>
+<body>
+
+    <p id="dd">India</p>
+    <h4>Hyderabad</h4>
+    <h4>Chennai</h4>
+    <h4>Pune</h4>
+    <h4>Mumbai</h4>
+    <h4>Bangalore</h4>
+
+    <div id="d1"> 
+        <h2>Edupoly</h2>
+        <h3>VENKAT</h3>
+        <div id="d3">
+            <h2>Code your career</h2>
+        </div>
+    </div>
+
+    <h4>VENKATA AVINASH</h4>
+
+    <p class="abc">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. 
+        Consequuntur aliquam maxime necessitatibus, veniam nisi, 
+        facilis quis itaque nihil ullam alias rerum tempore vitae illo, 
+        error modi pariatur omnis architecto molestias! </p>
+
+
+      <table border="1px" cellspacing="0" cellpading="0">
+           <tr>
+            <th>Country</th>
+            <th>Capital</th>
+            <th>Papulation(Millions)</th>
+            <th>Continent</th>
+            <th>Official Language</th>
+           </tr>
+           <tr>
+            <td>India</td>
+            <td>New Delhi</td>
+            <td>1400</td>
+            <td>Asia</td>
+            <td>Hindi</td>
+           </tr>
+           <tr>
+            <td>United States</td>
+            <td>Washington,D.C</td>
+            <td>331</td>
+            <td>North America</td>
+            <td>English</td>
+           </tr>
+           <tr>
+            <td>Brazil</td>
+            <td>Brasilia</td>
+            <td>214</td>
+            <td>South America</td>
+            <td>Portuguese</td>
+           </tr>
+           <tr>
+            <td>France</td>
+            <td>Paris</td>
+            <td>67</td>
+            <td>Europe</td>
+            <td>French</td>
+           </tr>
+           <tr>
+            <td>Japan</td>
+            <td>Tokyo</td>
+            <td>125</td>
+            <td>Asia</td>
+            <td>Japanese</td>
+           </tr>
+           <tr>
+            <td>Austraila</td>
+            <td>Canberra</td>
+            <td>26</td>
+            <td>Austraila</td>
+            <td>English</td>
+           </tr>
+           <tr>
+            <td>Egypt</td>
+            <td>Cairo</td>
+            <td>109</td>
+            <td>Africa</td>
+            <td>Arabic</td>
+           </tr>
+           <tr>
+            <td>Russai</td>
+            <td>Moscow</td>
+            <td>146</td>
+            <td>Europe/Asia</td>
+            <td>Russain</td>
+           </tr>
+           <tr>
+            <td>Canada</td>
+            <td>Ottawa</td>
+            <td>38</td>
+            <td>North America</td>
+            <td>English/French</td>
+           </tr>
+           <tr>
+            <td>South Africa</td>
+            <td>Pretoria</td>
+            <td>60</td>
+            <td>Africa</td>
+            <td>11 Official languages</td>
+           </tr>
+
+
+      </table>
+         
+        <h1 title="Best Fullstack trainingg">Edupoly</h1>
+        <h1 title="MERN MEAN PAYTHON">Code your career</h1>
+        <h1>CSS Selectors Example</h1>
+        <p>This page demnostrates different HTML elements for CSS selector practice</p>
+
+        <h2>List of Items</h2>
+
+        <ul>
+            <li class="fruit">Apple</li>
+            <li class="fruit">Banana</li>
+            <li class="vegetable">Carrot</li>
+            <li class="vegetable">Broccoli</li>
+        </ul>
+
+        <h2>Form Example</h2>
+        <form>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+            <button type="submit">submit</button>
+        </form>
+        
+        <h2>Links</h2>
+        <a href="https://www.example.com">Example</a>
+        <a href="https://www.github.com">GitHub</a>
+        <a href="https://google.com">Google</a>
+
+</body>
+</html>

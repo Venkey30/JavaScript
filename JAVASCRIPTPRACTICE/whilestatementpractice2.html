@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+/* 1. 
+    var a = 1;
+ 	while(a<=10) {
+ 	console.log(a)
+     a++
+    } 
+
+ 2. 
+    var a = 1;
+ 	while(a<10){
+ console.log(a)
+ a++
+    }
+3. 
+var a = “1”; //Invalid character
+ while(a<=10)
+ {
+ console.log(a)
+  a++
+    }
+
+ 4. 
+ 	var a = 1;
+        while(a<=10); //No output
+        {
+            console.log(a);
+            a--
+        } 
+ 5. 
+var a = "1";
+        while(a<="10")
+        {
+            console.log(a);
+            a++
+        } 
+6.
+ var a = 1;
+        while(a<="10")
+        {
+            console.log(a);
+            a++
+        } 
+7. 
+      var a = 0;
+while (++a <= 10) {
+ 	 console.log(a);
+} 
+
+
+8. 
+ var a = 1;
+while (a <= 10) {
+    console.log(a);
+    a += 1; // same as a++ or a = a+1
+}
+
+9. 
+var a = 1;
+while (a <= 10) {    
+    a++;
+    console.log(a);
+} 
+
+10. 
+var a = 1;
+while (a <= 10) {    
+    a = a+1;
+    console.log(a);
+} 
+
+11. 
+ var a = 1;
+        while (a <= 10)
+        {
+            console.log(a);
+           a--
+        } 
+        
+12. 
+ var i = 1;
+ 	   while(10>=i){
+        console.log(i)
+        i++
+    }  
+13. 
+ 	var i;
+    while(i<=10){
+        console.log(i);
+        i++
+    } 
+
+    14. 
+var i = 1;
+    while(i = 10){
+        console.log(i);
+       i++
+   	 }
+     
+15. 
+var i = 1;
+ 	   while(i == 10){
+ 	    console.log(i);
+ 	   i++
+ 	   } 
+
+       
+16. 
+ 	 var i = 1;
+    while(i === 10){
+     console.log(i);
+    i++
+    } 
+    
+17. 
+var i = 1;
+    while(i != 10){
+     console.log(i);
+    i++
+    }
+
+    
+18. 
+var i = 1;
+    while(i !== 10){
+     console.log(i);
+    i++
+    } 
+19. 
+ 	  var i = "hello";
+    while(i<=10){
+        console.log(i);
+         i++
+    } 
+    
+20.
+  	var k = 1;
+        while(k<=10){
+            console.log(k);
+            ++k
+        } 
+        
+21.
+  var b = "1";
+         while(b<="10"){
+            console.log(b);
+            b++
+         } 
+         
+22. 
+   var a = 5;
+            while(a<=10){
+                console.log(a);
+                a++
+            }
+                
+
+23.  
+ 	 var a = "5";
+               while(a<=10){
+                   console.log(a);
+                   a++
+               } 
+                   
+
+24. 
+  		var a = "5";
+               while(a<="10"){
+                   console.log(a);
+                   a++
+               }
+                   
+                   
+               
+25. 
+          var a = "5";
+               while(a<="50"){
+                   console.log(a);
+                   a++
+               } 
+               
+26. 
+  		 var a = 5;
+            while(a<10){
+                console.log(a);
+                a++
+            } 
+            
+27.  
+        var a;
+        while(a<=10){
+        console.log(a);
+         a++;
+            }
+            
+28. 
+  var a = 5 ;
+        while(a = 10){
+        console.log(a);
+         a++;
+            } 
+            
+29. 
+  	 var a = 5 ;
+        while(a == 10){
+        console.log(a);
+         a++;
+            } 
+            
+30. 
+ 	 var a = 5 ;
+        while(a === 10){
+        console.log(a);
+         a++;
+            }
+            
+            
+31. 
+  var a = 5 ;
+        while(a != 10){
+        console.log(a);
+         a++;
+            }
+         
+            
+32. 
+ var a = 5 ;
+        while(a !== 10){
+        console.log(a);
+         a++;
+            }
+         
+            
+33. 
+ var a = 5 ;
+        while(++a <= 10){
+        console.log(a);        
+            }
+        
+            
+34. 
+ 	  var a = 5 ;
+        while(a <= 10){
+        console.log(a);
+         a +=1;
+            }
+         
+            
+35. 
+  var a = 5 ;
+        while(a <= 10){
+        console.log(a);
+         ++a;
+            } 
+         
+            
+36. 
+   var a = 5 ;
+        while(10 >= a){
+        console.log(a);
+         a++;
+            } 
+            
+37. 
+ var a = "hi" ;
+        while(a <= 10){
+        console.log(a);
+         a++;
+            } 
+            
+38. 
+  var a = 5 ;
+        while(a <= 10){
+        console.log("Bike");
+         a++;
+            }
+         
+            
+39. 
+ 	var a = 5 ;
+            while(a <= 10){
+            console.log("Bike");
+             a = a+1;
+                }
+             
+                
+40. 
+ 		 var a = 5;
+            while(a<=10);
+            {
+                console.log(a);
+            a++;
+            }
+            
+            
+41. 
+   	var a = -10;
+        while(a<=10){
+            console.log(a);
+            a++
+        } 
+
+       
+42. 
+   		var a = -10;
+        while(a < 10){
+            console.log(a);
+            a++
+        } 
+            
+         
+43. 
+   	 var a = "-10";
+        while(a<=10){
+            console.log(a);
+            a++
+        }
+        
+44. 
+   var a = -10;
+        while(a<="10"){
+            console.log(a);
+            a++
+        } 
+
+45. 
+        var a = -10;
+        while(a<=10);
+        {
+            console.log(a);
+            a++
+        } 
+            
+
+46.
+       var a = -10;
+        while(a<=10){
+            console.log("abc");
+            a++
+        } 
+            
+        
+47.
+ var a = -10;
+        while(a = 10){
+            console.log(a);
+            a++
+        }
+           
+
+48. 
+ var a = -10;
+        while(a == 10){
+            console.log(a);
+            a++
+        }
+             
+       
+49. 
+ var a = -10;
+        while(a === 10){
+            console.log(a);
+            a++
+        }
+           
+         
+50. 
+  var a = -10;
+        while(a != 10){
+            console.log(a);
+            a++
+        }
+             
+        
+51. 
+      var a = -10;
+        while(a !== 10){
+            console.log(a);
+            a++
+        }
+            
+        
+52. 
+   	var a = -10;
+        while(a<=10){
+            console.log(a);
+            ++a
+        }
+
+        
+53.
+        var a = -10;
+        while(a<=10){
+            console.log(a);
+            a = a+1;
+        }
+            
+        
+54.
+        var a = -10;
+        while(a<=10){
+            console.log(a);
+            a +=1;
+        }
+            
+       
+55.  
+        var a = -10;
+        while(++a <= 10){
+            console.log(a);
+            
+        }
+           
+        
+56. 
+ var a = 10;
+        while(a <= -10){
+            console.log(a);  
+            a++          
+        }
+             
+         
+57. 
+ 		var a = -45;
+            while(a<=-25){
+                console.log(a);
+                a++;
+            }
+                
+           
+58.
+    var a = -45;
+                while(a<-24){
+                        console.log(a);
+                        a++;
+                    }
+                        
+                     
+59.
+                var a = -45;
+                    while(a<=-25);
+                {
+                        console.log(a);
+                        a++;
+                    }
+                       
+                    
+60.
+                    var a = -45;
+                    while(a = -25){
+                        console.log(a);
+                        a++;
+                    }
+                        
+                        
+                    
+61.
+            var a = -45;
+                    while(a === -25){
+                        console.log(a);
+                        a++;
+                    }
+                    
+                        
+                    
+62.
+ 		var a = -45;
+                    while(a != -25){
+                        console.log(a);
+                        a++;
+                    }
+                         
+
+63.
+       		var a = -45;
+            while(a !== -25){
+            console.log(a);
+            a++;
+            }
+            
+           
+
+64.
+ 		   var a = -45;
+                    while(a >= -25){
+                    console.log(a);
+                        a++
+                    }
+                        
+ 
+65.
+            var a = -45;
+                    while(a > -25){
+                    console.log(a);
+                        a++
+                    }
+                        
+
+                    
+
+65.
+             var a = -45;
+                    while(a<=-25){
+                        console.log(a);
+                        a += 1;
+                    }
+                        
+
+                   
+66.
+          var a = -45;
+                    while(a<=-25){
+                        console.log(a);
+                        a = a+1;
+                    }
+                        
+                     
+67.
+          var a = -45;
+                    while(a<=-25){
+                        console.log(a);
+                        ++a;
+                    }
+                        
+                   
+68.
+           var a = "-45";
+                    while(a<=-25){
+                        console.log(a);
+                        a++
+                    }
+                     
+69.
+                 var a = -45;
+                    while(a <= "-25"){
+                        console.log(a);
+                        a++;
+                    }
+                        
+                    
+70. 
+          var a = "-45";
+                    while(a <= "-25"){
+                        console.log(a);
+                        a++;
+                    }
+                       
+                    
+71. 
+                 var a = -45;
+                    while(++a <= -25){
+                        console.log(a);
+                        }
+                         
+                        
+72. 
+ 		var a = -25;
+                    while(-45 <= a){
+                        console.log(a);
+                        a--;
+                    }
+                        
+                    
+73. 
+             var i = -45;
+                    while(-25 >= i){
+                        console.log(i);
+                        i++;
+                    }
+                        
+                    
+74. 
+            var i = -45;
+                    while(-25 >= i){
+                        console.log(i);
+                        i--;
+                    }  
+                        
+
+                    
+75. 
+var a = 35;
+        while(a <= 45){
+         console.log(a);
+           a++;
+        }
+           
+        
+        
+76. 
+        var a = 35;
+        while(a < 45){
+         console.log(a);
+           a++;
+        }
+        
+77.
+        var a = 35;
+        while(a < 46){
+         console.log(a);
+           a++;
+        }
+           
+        
+78. 
+        var a = "35";
+        while(a <= 45){
+         console.log(a);
+           a++;
+        }
+           
+        
+79.
+        var a = 35;
+        while(a <= "45"){
+         console.log(a);
+           a++;
+        }
+        
+80.     
+ 	  var a = 35;
+        while(a <= 45){
+         console.log("Edupoly");
+           a++;
+        }
+           
+        
+81.
+        var a = 35;
+        while(a <= 45);
+        {
+         console.log(a);
+           a++;
+        }
+           
+        
+82. 
+        var a;
+        while(a <= 45){
+         console.log(a);
+           a++;
+        }
+           
+        
+83. 
+        var a = "";
+        while(a<=45){
+         console.log(a);
+           a++;
+        }
+           
+        
+ 84.
+        var a = 35;
+        while(a = 45){
+         console.log(a);
+           a++;
+        }
+           
+        
+85.
+        var a = 35;
+        while(a == 45){
+         console.log(a);
+           a++;
+        }
+           
+        
+ 86.
+        var a = 35;
+        while(a === 45){
+         console.log(a);
+           a++;
+        }
+           
+       
+87.
+        var a = 35;
+        while(a != 45){
+         console.log(a);
+           a++;
+        }
+           
+         
+88. 
+        var a = 35;
+        while(a !== 45){
+         console.log(a);
+           a++;
+        }
+           
+        
+89. 
+        var a = 35;
+        while(++a <= 45){
+         console.log(a);        
+        }
+         
+        
+90. 
+        var a = 35;
+        while(a <= 45){
+         console.log(a);
+           ++a;
+        }
+          
+        
+ 91.
+        var a = 35;
+        while(a <= 45){
+         console.log(a);
+           a += 1;
+        }
+            
+        
+ 92.
+        var a = 35;
+        while(a <= 45){
+         console.log(a);
+           a = a+1;
+        }
+           
+
+ 93.
+        var a = 35;
+        while(a >= 45){
+         console.log(a);
+           a++;
+        }
+           
+        
+94. 
+        var a = 35;
+        while(a > 46){
+         console.log(a);
+           a++;
+        }
+           
+        
+
+95. 
+        var a = 35;
+        while(a <= 45){
+         console.log(a);
+           a--;
+        }
+           
+        
+96. 
+        var a = 35;
+        while(45 >= a){
+         console.log(a);
+           a++;
+        }
+           
+        
+97. 
+        var a = 35;
+        while(45 >= a){
+         console.log(a);
+           a--;
+        }
+           
+        
+98. 
+var a = 21;
+        while(a <= 57){
+          console.log(a);
+          a++;
+        } 
+          
+        
+99.  
+        var a = 21;
+        while(a < 57){
+          console.log(a);
+          a++;
+        }  
+       
+100. 
+        var a = 21;
+        while(a < 58){
+          console.log(a);
+          a++;
+        }  
+           */
+
+
+
+
+/* 101.
+        var a = 21;
+        while(a >= 57){
+          console.log(a);
+          a++;
+        }
+102. 
+        var a = 21;
+        while(a > 57){
+          console.log(a);
+          a++;
+        }   
+103. 
+        var a;
+        while(a <= 57){
+          console.log(a);
+          a++;
+        }   
+104. 
+        var a = 21;
+        while(a <= 57);
+        {
+          console.log(a);
+          a++;
+        }  
+105. 
+        var a = "21";
+        while(a <= 57){
+          console.log(a);
+          a++;
+        }   
+106.
+        var a = 21;
+        while(a <= "57"){
+          console.log("car");
+          a++;
+        }   
+107. 
+        var a = 21;
+        while(a = 57){
+          console.log(a);
+          a++;
+        } 
+108. 
+        var a = 21;
+        while(a == 57){
+          console.log(a);
+          a++;
+        }   
+109. 
+        var a = 21;
+        while(a === 57){
+          console.log(a);
+          a++;
+        }  
+110. 
+        var a = 21;
+        while(a != 57){
+          console.log(a);
+          a++;
+        }   
+111. 
+        var a = 21;
+        while(a !== 57){
+          console.log(a);
+          a++;
+        }  
+112. 
+        var a = 21;
+        while(a <= 57){
+          console.log(a);
+          ++a;
+        }  
+113. 
+        var a = 21;
+        while(++a <= 57){
+          console.log(a);   
+        }  
+114. 
+        var a = 21;
+        while(a <= 57){
+          console.log(a);
+          a += 1;
+        }   
+115.
+        var a = 21;
+        while(a <= 57){
+          console.log(a);
+          a = a+1;
+        }  
+116. 
+        
+        var a = 57;
+        while(21 >= a){
+          console.log(a);
+          a--;
+        }   
+117. 
+        var a = 21;
+        while(57 >= a){
+          console.log(a);
+          a++;
+        }   
+118.
+        var a = 21;
+        while(57 >= a){
+          console.log(a);
+          a--;
+        }   
+119.
+        var a = "";
+        while(a <= 57){
+          console.log(a);
+          a++;
+        }
+120. 
+          var a = 10;
+        while(a >= 1){
+         console.log(a);
+         a--;
+        } 
+121. 
+        var a = 10;
+        while(a > 1){
+         console.log(a);
+         a--;
+        } 
+122. 
+        var a = 10;
+        while(a <= 1){
+         console.log(a);
+         a--;
+        } 
+123. 
+        var a = 10;
+        while(a > 0){
+         console.log(a);
+         a--;
+        } 
+124. 
+        var a = 10;
+        while(a = 1){
+         console.log(a);
+         a--;
+        } 
+125. 
+        var a = 10;
+        while(a == 1){
+         console.log(a);
+         a--;
+        } 
+126. 
+        var a = 10;
+        while(a === 1){
+         console.log(a);
+         a--;
+        } 
+127. 
+        var a = 10;
+        while(a != 1){
+         console.log(a);
+         a--;
+        } 
+128. 
+        var a = 10;
+        while(a !== 1){
+         console.log(a);
+         a--;
+        } 
+129. 
+        var a;
+        while(a >= 1){
+         console.log(a);
+         a--;
+        } 
+130. 
+        var a = 10;
+        while(a >= 1);
+        {
+         console.log(a);
+         a--;
+        } 
+131. 
+        var a = "10";
+        while(a >= 1){
+         console.log(a);
+         a--;
+        } 
+132.
+        var a = 10;
+        while(a >= "1"){
+         console.log(a);
+         a--;
+        } 
+
+133. 
+        var a = "";
+        while(a >= 1){
+         console.log(a);
+         a--;
+        } 
+134. 
+        var a = 10;
+        while(a >= 1){
+         console.log(a);
+         a -= 1;
+        } 
+135. 
+        var a = 10;
+        while(a >= 1){
+         console.log(a);
+         --a;
+        } 
+136. 
+        var a = 10;
+        while(a >= 1){
+         console.log("Bike");
+         a--;
+        } 
+137. 
+        var a = 10;
+        while(--a >= 1){
+         console.log(a);
+        } 
+138.
+        var a = 10;
+        while(1 >= a){
+         console.log(a);
+         a++;
+        } 
+139.
+        var a = 10;
+        while(1 >= a){
+         console.log(a);
+         a--;
+        } 
+140.      
+        var a = 10;
+        while(1 > a){
+         console.log(a);
+         a--;
+        } 
+141.    
+        var a = 10;
+        while(0 > a){
+         console.log(a);
+         a--;
+        }
+142. 
+        var i = 25;
+        while(i >= 1){
+         console.log(i);
+         i--;
+        } 
+143.   
+        var i = 25;
+        while(i > 1){
+         console.log(i);
+         i--;
+        } 
+144. 
+        var i = 25;
+        while(i > 0){
+         console.log(i);
+         i--;
+        } 
+145.
+        var i = 25;
+        while(i <= 1){
+         console.log(i);
+         i--;
+        } 
+146. 
+        var i = 25;
+        while(i < 1){
+         console.log(i);
+         i--;
+        } 
+147. 
+        var i = 25;
+        while(i = 1){
+         console.log(i);
+         i--;
+        } 
+148. 
+        var i = "25";
+        while(i >= 1){
+         console.log(i);
+         i--;
+        } 
+149.
+        var i = 25;
+        while(i >= "1"){
+         console.log(i);
+         i--;
+        } 
+150. 
+        var i = 25;
+        while(i == 1){
+         console.log(i);
+         i--;
+        } 
+151. 
+        var i = 25;
+        while(i === 1){
+         console.log(i);
+         i--;
+        } 
+152. 
+        var i = 25;
+        while(i != 1){
+         console.log(i);
+         i--;
+        } 
+153. 
+        var i = 25;
+        while(i !== 1){
+         console.log(i);
+         i--;
+        } 
+154. 
+        var i = 25;
+        while(i >= 1){
+         console.log(i);
+         i--;
+        } 
+155. 
+        var i;
+        while(i >= 1){
+         console.log(i);
+         i--;
+        } 
+156.
+        var i = 25;
+        while(i >= 1);
+        {
+         console.log(i);
+         i--;
+        } 
+157. 
+        var i = 25;
+        while(--i >= 1){
+         console.log(i);        
+        } 
+158. 
+        var i = 25;
+        while(i >= 1){
+         console.log(i);
+         i -= 1;
+        } 
+159.
+        var i = 25;
+        while(i >= 1){
+         console.log(i);
+         i = i-1;
+        } 
+160. 
+        var i = 25;
+        while(i >= 1){
+         console.log("HelloWorld");
+         i--;
+        } 
+161. 
+        var i = 25;
+        while(i >= 1){
+         console.log(i);
+         --i;
+        } 
+162. 
+        var i = 25;
+        while(1 <= a){
+         console.log(i);
+         i++;
+        } 
+163. 
+        var i = 25;
+        while(1 <= a){
+         console.log("Good");
+         i++;
+        } 
+164.
+        var i = 25;
+        while(1 <= a){
+         console.log(i);
+         i--;
+        }
+165. 
+     var k = 38;
+        while(k >= 25){
+          console.log(k);
+          k--;
+        } 
+166. 
+        var k = 38;
+        while(k > 25){
+          console.log(k);
+          k--;
+        } 
+167. 
+        var k = 38;
+        while(k > 24){
+          console.log(k);
+          k--;
+        } 
+168. 
+        var k = 38;
+        while(k >= 25){
+          console.log("string");
+          k--;
+        } 
+
+169. 
+        var k = "38";
+        while(k >= 25){
+          console.log(k);
+          k--;
+        } 
+170. 
+        var k = 38;
+        while(k >= "25"){
+          console.log(k);
+          k--;
+        } 
+171.
+        var k;
+        while(k >= 25){
+          console.log(k);
+          k--;
+        } 
+172.
+        var k = 38;
+        while(k >= 25);
+        {
+          console.log(k);
+          k--;
+        } 
+173. 
+        var k = "";
+        while(k >= 25){
+          console.log(k);
+          k--;
+        } 
+174. 
+        var k = 38;
+        while(k = 25){
+          console.log(k);
+          k--;
+        } 
+175. 
+        var k = 38;
+        while(k == 25){
+          console.log(k);
+          k--;
+        } 
+176. 
+        var k = 38;
+        while(k === 25){
+          console.log(k);
+          k--;
+        } 
+ 177.
+        var k = 38;
+        while(k != 25){
+          console.log(k);
+          k--;
+        } 
+ 178.
+        var k = 38;
+        while(k !== 25){
+          console.log(k);
+          k--;
+        } 
+179. 
+        var k = 38;
+        while(k <= 25){
+          console.log(k);
+          k--;
+        } 
+180. 
+        var k = 38;
+        while(k < 25){
+          console.log(k);
+          k--;
+        } 
+181. 
+        var k = 38;
+        while(k >= 25){
+          console.log(k);
+          k++;
+        } 
+182. 
+        var k = 38;
+        while(k >= 25){
+          console.log(k);
+          --k;
+        } 
+183. 
+        var k = 38;
+        while(k >= 25){
+          console.log(k);
+          k = k+1;
+        } 
+184.
+        var k = 38;
+        while(--k >= 25){
+          console.log(k);    
+        } 
+185. 
+        var k = 38;
+        while(25 <= k){
+          console.log(k);
+          k++;
+        }
+186. 
+        var k = 38;
+        while(25 <= k){
+          console.log(k);
+          k--;
+        }
+187. 
+        var k = 38;
+        while(24 < k){
+          console.log(k);
+          k--;
+        } 
+188. 
+        var k = 38;
+        while(25 <= k){
+          console.log("Laptop");
+          k--;
+        } 
+189. 
+var x = 10;
+        while(x >= -10){
+          console.log(x);
+          x--;
+        } 
+190. 
+        var x = 10;
+        while(x > -11){
+          console.log(x);
+          x--;
+        } 
+191.
+        var x = 10;
+        while(x <= -10){
+          console.log(x);
+          x--;
+        } 
+192. 
+        var x = 10;
+        while(x < -10){
+          console.log(x);
+          x--;
+        } 
+193. 
+        var x = "10";
+        while(x >= -10){
+          console.log(x);
+          x--;
+        } 
+194.
+        var x = 10;
+        while(x >= "-10"){
+          console.log(x);
+          x--;
+        } 
+195. 
+        var x;
+        while(x >= -10){
+          console.log(x);
+          x--;
+        } 
+196. 
+        var x = 10;
+        while(x >= -10);
+        {
+          console.log(x);
+          x--;
+        } 
+197. 
+        var x = "";
+        while(x >= -10){
+          console.log(x);
+          x--;
+        } 
+198. 
+        var x = 10;
+        while(x = -10){
+          console.log(x);
+          x--;
+  } 
+199. 
+        var x = 10;
+        while(x == -10){
+          console.log(x);
+          x--;
+        } 
+200. 
+        var x = 10;
+        while(x === -10){
+          console.log(x);
+          x--;
+        } */ 
+
+    </script>
+</body>
+</html>

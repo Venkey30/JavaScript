@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // var x = 100;//here x is global variable so its defined as global scope
+
+        // function abc() {
+        //     console.log(x);
+        // }
+        // abc();
+
+
+        // function abc() {
+        //     var x = 100;//here we declare a x inside the function so its not global scope
+        //     console.log(x);//once function call is completed then that function will removed from memory
+        // }
+        // abc();
+        // console.log(x);
+
+        // function abc(){
+        //     x = 100;//if we declare a variable wwithout var that variable will consider as global variable
+        //     console.log(x);
+        // }
+        // abc();
+        // console.log(x);
+
+
+        // function abc(){
+        //     var x = 100;
+        //     x++;
+        //     console.log(x);
+        // }
+        // abc();
+        // abc();
+
+
+    //    var x = 100;
+    //     function abc(){ 
+    //         x++;
+    //         console.log(x);
+    //     }
+    //     abc();
+    //     abc();
+
+        // var x = 100;
+        // function abc(){ 
+        //     var x = 200;
+        //     x++;
+        //     console.log(x);
+        // }
+        // abc();
+        // abc();
+
+        // var x = 100;
+        // function abc(){
+        //     var x = 200;
+        // }
+        // console.log(x)
+
+        // var x = 100;
+        // function abc(){
+        //     var x = 200;  
+        // }
+        // abc();
+        // console.log(x);
+
+
+        // var x = 100;
+        // function abc(){
+        //     var x = 200;
+        //     console.log(x); 
+        // }
+        // abc();
+        // console.log(x);
+
+        
+
+        // var x = 100;
+        // function abc(){
+        //     var x = 200;
+        //     x = x+10;
+        // }
+        // abc();
+        // console.log(x);
+
+
+        // var x = 100;
+        // function abc(){
+        //     var x = 200;
+        //     x = x+10;
+        //     console.log(x);
+        // }
+        // abc();
+        // console.log(x);
+
+
+       /*  BLOCK SCOPE */
+
+    //    let w = 244;
+    //    {
+    //     var q = 200;
+    //     let p = 100;// we are not able to create global variables by using let. If we create by using let that will present in block once the block is completed that will be removed from memory
+    //     console.log(w);
+    // }
+    //    console.log(q);
+    //    //console.log(p);
+    //    console.log(w);
+        
+        // let w = 244;
+        // setTimeout(function () {
+        //     {
+        //         var q = 200;
+        //     var p = 100;
+        //     console.log(p);
+        //     }
+            
+        // },1)
+        // console.log(w);
+
+        // if(10>4){
+        //     let a = 294;
+        // }
+        // console.log(a);
+
+        // for(let i =0; i<=4; i++){
+        //     console.log("hello")
+        // }
+
+        // for(let i =0; i<=4; i++){
+        //     console.log("hello");
+        // }
+        // console.log(i);
+
+        // for(var i =0; i<=4; i++){
+        //     console.log("hello");
+        // }
+        // console.log(i);
+
+        // var ar = [function(){console.log('hi')}, function(){console.log('hello')}];
+        // ar[1]()
+        // ar[0]()
+
+        // var ar = []
+        // for(var i=1; i<=3; i++){
+        //     ar.push(function(){console.log('hello')})
+        // }
+        // console.log(ar);
+        // ar[1]()
+        // ar[0]()
+
+        // var ar = []
+        // for(var i=1; i<=3; i++){
+        //     ar.push(function(){console.log(i);})
+        // }
+        // console.log(ar);
+        // ar[1]()
+        // ar[0]()
+
+
+        // var ar = []
+        // for(let i=1; i<=3; i++){
+        //     ar.push(function(){console.log(i);})
+        // }
+        // console.log(ar);
+        // ar[2]()
+        // ar[1]()
+        // ar[0]()
+
+
+        // var br = [23,45,18,76]
+        // var ar = []
+        // for (var i=0; i<=br.length-1;i++){
+        //     ar.push(function(){console.log("Hello");})
+        // }
+        // console.log(ar);
+        // ar[2]()
+
+
+        //  var br = [23,45,18,76]
+        //  var ar = []
+        // for (var i=0; i<=br.length-1;i++){
+        //     ar.push(function(){console.log(i);})
+        // }
+        // console.log(ar);
+        // ar[2]()
+
+        //  var br = [23,45,18,76]
+        //  var ar = []
+        //     for (var i=0; i<=br.length-1;i++){
+        //     ar.push(function(){console.log(br[i]);})
+        // }
+        // console.log(ar);
+        // ar[2]()
+
+
+        // var br = [23,45,18,76]
+        // var ar = []
+        //     for (let i=0; i<=br.length-1;i++){
+        //     ar.push(function(){console.log(br[i]);})
+        // }
+        // console.log(ar);
+        // ar[2]()
+
+
+        var br = [23,45,18,76]
+        var ar = []
+        var cr = [];
+            for (let i=0; i<=br.length-1;i++){
+            ar.push(function(){console.log(br[i]);})
+        }
+        console.log(ar);
+
+        br.forEach(function(a){
+            cr.push(function(){console.log(a);})
+        })
+        console.log(cr);
+        cr[2]()
+        ar[2]()
+        
+
+
+
+    </script>
+</body>
+</html>
+
+<!-- 
+When we have outer function and inner function then outer function 
+variables bind to the inner function under closure scope 
+
+==>global scope
+==>function scope
+==>block scope
+==>closure scope
+
+scope: scope is the accessbility of variable which is binded to function or a location
+
+-->

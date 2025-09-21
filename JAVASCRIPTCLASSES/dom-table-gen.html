@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ol id="d1"></ol>
+
+    <table border="2px">
+
+        <thead>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Color</th>
+        </thead>
+
+        <tbody id="d2"></tbody>
+
+        <!-- <tr>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Color</th>
+        </tr> -->
+    </table>
+    <script>
+
+        var ar = [
+
+                                  {
+                                    cname: 'swift',
+                                    ccost: 1200000,
+                                    color: 'blue'
+                                  },
+                                  {
+                                    cname: 'I20',
+                                    ccost: 1000000,
+                                    color: 'red'
+                                  },
+                                  {
+                                    cname: 'BMW',
+                                    ccost: 5600000,
+                                    color: 'green'
+                                  },
+                                  {
+                                    cname: 'Rolls Royce',
+                                    ccost: 4000000,
+                                    color: 'white'
+                                  }
+                         ]
+
+
+
+                         ar.forEach(function(cobj){
+                            var nli = document.createElement("li")
+                            nli.innerText = cobj.cname;
+                            var z= document.getElementById("d1")
+                            z.appendChild(nli)
+                         })
+
+                         ar.forEach(function(cobj){
+                            var ntr = document.createElement("tr")
+                            var ntd = document.createElement("td")
+                            ntd.innerText = cobj.cname
+                            ntr.appendChild(ntd)
+
+
+                            var ctd = document.createElement("td")
+                            ctd.innerText = cobj.ccost;
+                            ntr.appendChild(ctd)
+
+                            var colortd = document.createElement("td")
+                            colortd.innerText = cobj.color;
+                            ntr.appendChild(colortd)
+
+
+                            var z = document.getElementById("d2")
+                            z.appendChild(ntr)
+                         })
+
+            // for (var i=0; i<=ar.length-1;i++){
+            //     var nli = document.createElement("li")
+            //     nli.innerText = ar[i].cname;
+            // var z = document.getElementById("d1")
+            // z.appendChild(nli)
+            // }
+
+    </script>
+
+
+</body>
+</html>

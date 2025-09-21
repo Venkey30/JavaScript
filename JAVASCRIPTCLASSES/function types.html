@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    //   //console.log(add(11,33));//we can able to access function declaration before the function definition
+    //   function add(a,b){
+    //     c = a+b;
+    //     return c;
+    //   }//function declaration
+    //  // console.log(sum(10,23));before the function declaration we are not able to access function literals. We can only access after declaration
+    //   var sum = function(a,b){
+    //     c = a+b;
+    //     return c;
+    //   }
+    //   console.log(sum(20,30));//here sum is variable which is referring to function or ananymous function
+
+
+    //   var a = 100;//Number literal
+    //   var b = "Venkat"//String literal
+    //   var c = true;//boolean literal
+    //   var d = [10,20,30,40]//array literal
+    //   var e = {firstname:"Venkat"}//Object literal
+    //   var sum = function(a,b){//function literal. If there is no name for function is called ananymous function
+    //     c = a+b;
+    //     return c;
+    //   }//function as variable, function literal, function expression, function as data
+
+
+        // (function(){//if we declare a function without name that needs to be excute immediately. Those functions are known as immediately executable functions
+        //   console.log("Hello")
+        // })()
+        
+        
+        function abc(foo){
+          console.log(foo);
+        }
+
+        abc(function(){console.log("Hello Edupoly")});
+
+        function def(x){
+          console.log(x);
+          x();
+        }
+        def(function(){console.log("Hello Venkat")});
+
+
+
+    </script>
+</body>
+</html>
+
+<!-- 
+function declarations
+function literals, function expressions, function as variable
+Ananymous functions
+immediately invoked function expressions, self executable functions
+
+==>If the function don't have name is known as ananymous functions
+
+function Parameters: function definition or function declaration lo uande variables ni parameters antaru
+function arrguments: Function ni call chesthunapudu pass chese values ni arrguments antaru
+
+==>Oka function ni arrgument ga pass chesthee aa arrgument ga pass chesina function ni call back function antaru
+
+==>Number literal, string literal,boolean literal, array literal,object literal, function literals ni 
+    arrguments ga pass cheyochu.
+
+What is call back function: Call back function is a ananymous function which is passed as an arrgument to in a function call
+==>Call back functions ni accept chese functions ni first functions antaru.
+
+==>first class function is a function that accepts the call back functions is called first class functions.
+-->

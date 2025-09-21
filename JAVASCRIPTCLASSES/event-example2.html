@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="d1">
+    <input type="text" id="d2">
+    <br>
+    <button onclick="add()">Add</button>
+    <button onclick="sub()">Substract</button>
+    <button onclick="mul()">Multiply</button>
+
+</body>
+     
+      <script>
+
+        function add(){
+            var c = +document.getElementById("d1").value;
+            var d = +document.getElementById("d2").value;
+            console.log(c + d);
+
+        }
+        function sub(){
+            var e = -document.getElementById("d1").value;
+            var f = -document.getElementById("d2").value;
+            console.log(e - f);
+
+        }
+        function mul(){
+              var g = document.getElementById("d1").value;
+              var h = document.getElementById("d2").value;
+              console.log(g * h);
+
+        }
+
+      </script>
+
+
+</html>

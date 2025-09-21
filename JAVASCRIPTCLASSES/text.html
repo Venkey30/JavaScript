@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="d3">
+    <button onclick="addStu()">Add Student</button>
+    <ul id="d2"></ul>
+    <script>
+        //data
+        //logic
+        //UI
+        var ar = ['jaya', 'nani', 'sai', 'suresh', 'srinu']
+
+ function genList(){
+              /* return function (){ */
+            document.getElementById("d2").innerText = ""
+        ar.forEach(function(a,i){
+            //generate list items
+            var nli = document.createElement("li")
+            nli.innerText = a;
+            var dbtn = document.createElement("button")
+            dbtn.innerText= "Delete"
+            dbtn.onclick=function(){
+            ar.splice(i, 1)
+            genList();
+            }
+            nli.appendChild(dbtn)
+            document.getElementById("d2").appendChild(nli)
+        })
+      }
+        
+        genList()
+        function addStu(){
+            var ns = document.getElementById("d3").value;
+            ar.push(ns)
+            genList();
+
+
+            // var nsli = document.createElement("li")
+            // nsli.innerText = document.getElementById("d3").value;
+            // document.getElementById("d2").appendChild(nsli)
+
+        }
+
+    </script>
+</body>
+</html>

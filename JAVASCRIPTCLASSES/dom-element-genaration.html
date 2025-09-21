@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #d1{
+            width: 300px;
+            height: 200px;
+            border: 2px solid;
+        }
+        #d2{
+            width: 300px;
+            height: 200px;
+            border: 2px solid;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Venkat</h1>
+    <div id="d1"></div>
+
+    <ul id="d2"></ul>
+</body>
+<script>
+    var x = document.createElement("h1")//by using createElement method we can create new element
+    x.innerText = "Venkat";
+
+    var y = document.getElementById("d1")
+    y.appendChild(x)
+    //document.body.appendChild(x)//by using appendChild method we can append the element to body
+    console.log(x);
+
+    // var z = document.getElementById("d2")
+    // z.appendChild(x)
+    // console.log(x);
+
+    var countries = ["Germany","Srilanka","Japan","USA","Norway"]
+    for (var i=0; i<=countries.length-1; i++){
+        var nli = document.createElement('li')
+       nli.innerText = countries[i]
+     var k = document.getElementById("d2")
+     k.appendChild(nli)
+    }
+    console.log(li);
+
+
+    // var l1 = document.createElement("li")
+    // l1.innerText = "India"
+
+    // var l2 = document.createElement("li")
+    // l2.innerText = "Sweden"
+
+    // var z = document.getElementById("d2")
+    // z.appendChild(l1)
+    // z.appendChild(l2)
+    // console.log(l1);
+    // console.log(l2);
+</script>
+</html>

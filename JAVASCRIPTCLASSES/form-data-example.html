@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Sample Form with Default Values</title>
+</head>
+<body>
+
+<h2>Sample Input Form (with Default Values)</h2>
+
+<form onsubmit="abc(event)">
+  <!-- Text Input -->
+  <label for="fullname">Full Name:</label><br>
+  <input type="text" id="fullname" name="fullname" value="John Doe"><br><br>
+
+  <!-- Password Input -->
+  <label for="password">Password:</label><br>
+  <input type="password" id="password" name="password" value="default123"><br><br>
+
+  <!-- Radio Buttons -->
+  <label>Gender:</label><br>
+  <input type="radio" id="male" name="gender" value="male" checked>
+  <label for="male">Male</label><br>
+  <input type="radio" id="female" name="gender" value="female">
+  <label for="female">Female</label><br><br>
+
+  <!-- Checkboxes -->
+  <label>Hobbies:</label><br>
+  <input type="checkbox" id="reading" name="hobbies" value="Reading" checked>
+  <label for="reading">Reading</label><br>
+  <input type="checkbox" id="traveling" name="hobbies" value="Traveling">
+  <label for="traveling">Traveling</label><br>
+  <input type="checkbox" id="sports" name="hobbies" value="Sports" checked>
+  <label for="sports">Sports</label><br><br>
+
+  <!-- Select Box -->
+  <label for="country">Country:</label><br>
+  <select id="country" name="country">
+    <option value="">--Select--</option>
+    <option value="us" selected>United States</option>
+    <option value="uk">United Kingdom</option>
+    <option value="ca">Canada</option>
+  </select><br><br>
+
+  <!-- Textarea -->
+  <label for="comments">Comments:</label><br>
+  <textarea id="comments" name="comments" rows="5" cols="30">This is a default comment.</textarea><br><br>
+
+  <!-- Submit Button -->
+  <input type="submit" onclick="abc()" value="Submit">
+</form>
+
+<script>
+    function abc(ev){
+        ev.preventDefault();
+        var regObj = {}
+        var fd = new FormData(ev.target)
+        console.log(fd);
+
+        for(k of fd.keys()){
+            console.log(k);
+            if (fd.getAll(k).length==1){
+                regObj[k]=fd.get(k)
+            }
+            else{
+                regObj[k] = fd.getAll(k)
+            }
+        }
+        console.log(regObj);
+
+
+
+
+        //  var fd = new FormData(ev.target)
+        //  console.log(fd);
+        //  fd.forEach(function (a, b){
+        //     console.log(a, b);
+        //  } )
+
+         /* for(k of fd.keys()){ */
+         /* for(k of fd.entries()){ */
+         /* for(k of fd.values()){ */
+         //console.log(k);
+         /* console.log(k, "::", fd.getAll(k)); */
+         }
+
+        // console.log(fd);
+        // console.log(fd.keys);
+        // console.log(fd.getAll('hobbies'));
+        // console.log(fd.values());
+    //}
+
+</script>
+</body>
+</html>

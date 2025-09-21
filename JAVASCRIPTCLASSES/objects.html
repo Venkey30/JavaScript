@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+         var ar = ["vivo60", "32gb", "128gb", "1000mah", '6.7', '10.6', '18.9']
+        //  var br = {
+        //               model:"vivo60",
+        //               memory:"32gb",
+        //               storage:"128gb",
+        //               battery:"1000mah",
+        //               screensize:'6.7'
+        //           }
+        //           console.log(br);
+
+                   var br = {
+                            "id": 2,
+                            "title": "Microsoft Xbox X/S Wireless Controller Robot White",
+                            "image": "https://storage.googleapis.com/fir-auth-1c3bc.appspot.com/1692255251854-xbox.jpg",
+                            "price": 57,
+                            "description": "Experience the modernized design of the Xbox wireless controller in robot white, featuring sculpted surfaces and refined Geometry for enhanced comfort and effortless control during gameplay\r\nStay on target with textured grip on the triggers, bumpers, and back case and with a new hybrid D-pad for accurate, yet familiar input\r\nMake the controller your own by customizing button Mapping with the Xbox accessories app",
+                            "brand": "microsoft",
+                            "model": "Xbox X/S",
+                            "color": "white",
+                            "category": "gaming",
+                            "popular": true,
+                            "discount": 4,
+                            "discount_price":15,
+                            "discount-price1":20,
+                            rating:{
+                                "rate":4.7,
+                                "count":500
+                             }
+                            
+                            }
+                            console.log(br.title);
+                            console.log(br.price);
+                            console.log(br['price']);//we can also able to pass the string in square brakets.
+                            console.log(br.model);
+                            console.log(br.description);
+                            console.log(br.image);
+                            console.log(br.discount_price);
+                            console.log(br["discount-price1"]);
+
+                            var k = "price";
+                            console.log(br[k]);
+                            //console.log(br.rate);
+                            console.log(br.rating.rate);
+                            console.log(br.rating.count);
+                            console.log(br['rating'] ['count']);//we used here square braket notation
+                            console.log(br['rating'] ['rate']);//we used here square braket notation
+
+                            for(var j in br){ //here we used in method. That is used for to repeat the for loop based on the number of properties in object.
+                               // console.log("Hi");
+                               //console.log("Hi", j);//here we will get properties
+                                console.log("Hi",j, br[j]);//here will get properties along with values. This is called interation of object by using for in.
+                            }
+
+
+
+
+    </script>
+</body>
+</html>
+
+<!-- when we maintain data into key value pairs is called object litral -->

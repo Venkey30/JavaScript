@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+    </style>
+</head>
+<body>
+    <!-- <input type="text" id="d1"> 
+    <button onclick="abc()">Show data in console</button>
+
+    <script>
+        function abc(){
+            var b = document.getElementById('d1')
+            console.dir(b.value);
+            
+        } 
+    </script> -->
+
+    <!-- <input type="radio" name="gen" value="male">:Male
+    <input type="radio" name="gen" value="female">:Female
+    <input type="radio" name="gen" value="others">:Others
+    <button onclick="abc()" type="button">Show the gender</button> -->
+
+   <!--  <form name="mform">
+        <input type="radio" name="gen" value="male">:Male
+        <input type="radio" name="gen" value="female">:Female
+        <input type="radio" name="gen" value="others">:Others
+        <button onclick="abc()" type="button">Show the gender</button>
+    </form> -->
+
+    <!-- <input type="radio" name="gen" value="male" onchange="xyz(event)">:Male
+    <input type="radio" name="gen" value="female" onchange="xyz(event)">:Female
+    <input type="radio" name="gen" value="others" onchange="xyz(event)">:Others -->
+    <!-- <button onclick="abc()" type="button">Show the gender -->
+
+
+        <!-- <input type="checkbox" name="tech" onchange="abc(event)" value="angular">: Angular
+        <input type="checkbox" name="tech" onchange="abc(event)" value="reactjs">: React
+        <input type="checkbox" name="tech" onchange="abc(event)" value="nodejs">: NodeJs
+        <input type="checkbox" name="tech" onchange="abc(event)" value="java">: Java
+        <input type="checkbox" name="tech" onchange="abc(event)" value="py">: Python -->
+
+        <form name="sform">
+            <input type="checkbox" name="tech" onchange="abc(event)" value="angular">: Angular
+            <input type="checkbox" name="tech" onchange="abc(event)" value="reactjs">: React
+            <input type="checkbox" name="tech" onchange="abc(event)" value="nodejs">: NodeJs
+            <input type="checkbox" name="tech" onchange="abc(event)" value="java">: Java
+            <input type="checkbox" name="tech" onchange="abc(event)" value="py">: Python
+            <button type="button" onclick="abc()">Show Technologies </button>
+        </form>
+    <script>
+
+        /* function abc(){
+            var d = document.querySelectorAll("input")
+            for (var i=0; i<=d.length-1; i++){
+                if(d[i].checked === true)
+                console.log(d[i].value);
+            }
+            //console.dir(d);
+        } */
+
+       /* function abc(){
+            var s = document.getElementsByName("gen")
+             s.forEach 
+            for (var i=0; i<=s.length-1; i++){
+                if(s[i].checked === true)
+                console.log(s[i].value);
+            } 
+        }*/
+
+        /* function abc(){
+             var s = document.mform.gen.value;
+             console.log(s)
+
+        } */
+
+        
+        /* function xyz(ev){
+            console.log(ev.target.value);
+            
+        } */
+        /* var technologies = []
+        function abc(ev){
+            if(ev.target.checked === true){
+                technologies.push(ev.target.value)
+            }
+            else{
+                var i = technologies.indexOf(ev.target.value);
+                technologies.splice(i,1)
+            }
+            
+            console.log(technologies);
+            
+        } */
+
+        function abc() {
+            var technologies = []
+            document.sform.tech.forEach(function (el) {
+                if (el.checked === true){
+                    technologies.push(el.value)
+                }
+            }) 
+            console.log(technologies);
+        }
+    </script>
+</body>
+</html>

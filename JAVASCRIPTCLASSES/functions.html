@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        /* Examples for factorial of a number 
+         
+         var n = 5;
+         var f = 1;
+         for(var i=n; i>=1; i--){
+            f = f*i
+         }
+            console.log(f);
+
+         var m = 6;
+         var f1 = 1;
+         for(var j=m; j>=1; j--){
+            f1 = f1*j
+         }
+            console.log(f1);
+
+         var l = 10;
+         var f2 = 1;
+         for(var o=l; o>=1; o--){
+            f2 = f2*o
+         }
+            console.log(f2);
+         
+        var h = 8
+        var f3 = 1;
+        for(var k=h; k>=1; k--){
+            f3 = f3*k      
+        }
+            console.log(f3);
+
+        var y = 20;
+        var f4 = 1;
+        for(var x=y; x>=1; x--){
+            f4 = f4*x   
+        }
+            console.log(f4);
+
+        var w = 15;
+        var f5 = 1;
+        for(var z=w; z>=1; z--){
+            f5 = f5*z   
+        }
+            console.log(f5);
+*/
+
+/* Code for finding the factorial for number with functions*/
+
+/* Line no: 61 to 67 this lines code is called function declaration */
+/* Line 62 to 67 this lines of code is called function body, this should be in curlly braces {} */
+        
+        function factorial(n)//function signature or declaration or function prototype
+        //function is key and factorial is function name and n is parameter
+        {//function body starts
+            var f = 1;
+        for(var i=n; i>=1; i--){
+            f = f*i
+        }
+           return f;
+        }//function body ends
+
+        var x = 5;
+        var f4 = factorial(x);//in call we are sending a parameter that is x
+        console.log(f4);
+    
+        var m = 6;
+        var f1 = factorial(m);//m is parameter
+        console.log(f1);
+
+
+        var h = 8;
+        var f3 = factorial(h);
+        console.log(f3); 
+            
+        var l = 10;
+        var f2 = factorial(l);
+        console.log(f2); 
+        
+        var s = 14;
+        var f5 = factorial(s);
+        console.log(f5);
+
+    </script>
+</body>
+</html>
+
+<!-- 
+What is function: A function is a block of code that runs only when its called. You can pass data(parameters)
+into a function, and the function can return a result.
+
+Syntax:
+function functionName(parameters){
+//code block
+return result;(optional)
+}
+
+ -->

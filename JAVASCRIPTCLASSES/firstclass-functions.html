@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //  setTimeout(function(){console.log("Hello Venkat"); },2000)
+
+        //  setTimeout(function(){console.log("Hello Avinash"); },4000)
+
+        //  setTimeout(function(){console.log("Hello Ananya"); },10000)
+
+       // setInterval(function(){console.log("Hello Venkat");}, 2000)
+
+       var a = 1;
+    //    setInterval(function(){
+    //     console.log(a);
+    //     a++;
+    //    }, 500)
+
+       var x = setInterval(function(){
+        console.log(a);
+        if(a === 10){
+            clearInterval(x)
+        }
+        a++;
+       }, 500)
+
+
+    </script>
+</body>
+</html>
+
+<!-- 
+setTimeout: setTimeout ane function second arrgument ni tisukuntundhi. First arrgument ga oka function ni 
+             and second arrgument ga oka number ni tisukuntundhi. second arrgument ga eachina number ni milli 
+             seconds ga consider chesi anii milli seconds tharvatha first arrgument ga pass chesina function ni
+             execute chesthundhi
+
+setInterval: second arrgument ga pass chesina number of milli seconds tharvatha function excute chesthundhi. So adhii 
+             repeated ga call chesthune uantadhi.              
+             
+-->

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //var s1 = "Venkatramu";
+        //console.log(s1.charAt(5));
+        //console.log(s1[5]);
+        //console.log(s1[-5]);//negative index will not work in charAt method
+        //console.log(s1.at(-2));// negative index will work in at method. Negative index start from -1. 
+        //console.log(s1.at(-0));//If we give -0 it will consider as 0 index
+        //console.log(s1.charAt(-0));// -0 will consider as o index in charAt method
+         
+        //console.log(s1.charAt());//empty string
+        //console.log(s1[25]);//undefined
+
+        //console.log(s1.charAt(true));//here true consider as index 1
+        //console.log(s1.charAt(undefined));//here undefined consider as index 0
+         
+        //console.log(s1.charAt());//here empty string consider as 0 index
+        //console.log(s1.charAt(""));//here empty string "" consider as 0 index
+        //console.log(s1.charAt([]));//here empty array[] will consider 0 index
+        //console.log(s1.charAt([""]));//here empty array[""] will consider 0 index
+        //console.log(s1.charAt([" "]));//here empty array[" "] will consider 0 index
+         
+        //console.log(s1.charAt([2]));//here this will consider as index 2
+        //console.log(s1.charAt(["2"])); //here this will consider as index 2
+        
+        //var s2 = "XYZWSTU" 
+
+        // console.log(s1[3]);
+        // console.log(s2[3]);
+
+        // console.log(s1.charAt(3));
+        // console.log(s2.charAt(3));
+
+        //var s1 = "వెంకట్రాము"
+        // console.log(s1.charAt(0));
+        // console.log(s1.charAt(1));
+        // console.log(s1.charAt(2));
+        // console.log(s1.charAt(3));
+        // console.log(s1.charAt(4));
+        // console.log(s1.charAt(5));
+        // console.log(s1.charAt(6));
+        // console.log(s1.charAt(7));
+        // console.log(s1.charAt(8));
+        // console.log(s1.charAt(9));
+        // console.log(s1.charAt(10));
+
+        // for(var i=0; i<=s1.length-1; i++){//excute the string
+        //     console.log(s1[i]);
+        // }
+        // console.log(s1.length);
+        // console.log(s1);
+
+        // for(var i=s1.length-1; i>=0; i--){// reverse the string
+        //     console.log(s1[i]);
+        // }
+
+        // var s1 = "VENKATARAMU"
+        // console.log(s1.charCodeAt(0));//charCodeAt method will give unicode or asskey value of index element
+   
+        //var s1 = "ABCDEFGHI";
+        //var s2 = "XYZWSTU"
+        //var s2 = "abcdefgh"
+        //console.log(s2.charCodeAt(0));//for upercases and lowercases charcode is different
+        // console.log(s1.charCodeAt(2));//charCodeAt will gives the character code.
+        // console.log(s1.charCodeAt(1));
+        //console.log(s1.charCodeAt(0));
+
+        // console.log(String.fromCharCode(65));//fromCharCode will gives character of string
+        // console.log(String.fromCharCode(0));
+        // console.log(String.fromCharCode(1));
+        // console.log(String.fromCharCode(22));
+        // console.log(String.fromCharCode(33));
+        // console.log(String.fromCharCode(25));
+        // console.log(String.fromCharCode(26));
+        // console.log(String.fromCharCode(45));
+
+        // for (var i=0; i<=100; i++){
+        //     console.log(String.fromCharCode(i));//this for loop will gives us charCode of 1to100 numbers.
+        // }
+
+        // for (var i=0; i<=100; i++){
+        //     console.log(i, String.fromCharCode(i));//this for loop will gives us charCode of 1to100 numbers.
+        // }
+
+        // var s1 = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit ea aspernatur consectetur aliquam dignissimos vero labore quidem? Quaerat pariatur exercitationem amet cumque doloribus nihil laudantium? Dolorem corporis pariatur nemo numquam."
+        // console.log(s1.includes('x'));// this includes method will gives true or false if the character is present it will give true or not it will give false
+        // console.log(s1.indexOf('X'));//this indexOf method will give index of that particular character. If character not present it will give -1
+
+        //  var s1="venkat"
+        //  var s2="ramu"
+        //  console.log(s1.concat("",s2));//concat method will do two sgtrings in beside.
+        //  console.log(s2.concat("",s1));
+
+        // var s1 = "Venkataramaiah"
+        // var s2 = "Avinash"
+        // var s3 = "Ananya"
+        // console.log(s1.indexOf('a'));
+        // console.log(s1.lastIndexOf('a'));//lastIndexOf method will give last index value of character
+        
+    //    var k = s1.padEnd(30)//padEnd method will do values pads this string with a given string
+    //    console.log(k, "Hi");
+    //    console.log(k.length);
+    //    //console.log(s1, 'hi');
+    //    var j = s2.padEnd(20)
+    //    console.log(s2, "hi");
+    //    console.log(j.length);
+    //    var l = s3.padEnd(40)
+    //    console.log(s3, "hi");
+    //    console.log(l.length);
+
+        // var s4 = "Sudhakar"
+        // var j = s4.padEnd(30)
+        // console.log(j,'hi');
+        // s4.length="10"
+        //console.log(s4);
+
+        // var s4 = "Sudhakar"
+        // var j = s4.padEnd(30,"$")//this will print special character in between two strings
+        // console.log(j,'hi');
+        // s4.length="10"
+
+
+        // var s4 = "Sudhakar"
+        // var j = s4.padStart(30)//padStart will do the empty space before the string
+        // console.log(j,'hi');
+        // s4.length="10"
+
+        // var s4 = "Sudhakar";
+        // var j = s4.padStart(30, "@")//this will print special character before the string, it will accupy the empty space before the string
+        // console.log(j,'hi');
+        // s4.length="10"
+
+
+        // var s1 = "Avinash";
+        // console.log(s1.repeat(2));//repeat method will used for to print the one string in multiple times.
+
+        // var s1 = "Avinash";
+        // var y = s1.replace('v', 'n')//replace method will used for to replace the one character with another character in string
+        // console.log(y);
+        // console.log(s1);
+
+        // var s1 = "Avinash";
+        // var s1 = s1.replace('v', 'n')//this will override the string
+        // console.log(s1);
+
+        // var s1 = "Ananaya";
+        //  s1 = s1.replaceAll('a','y')//replaceAll method will used for to replace the new character with all matches characters.
+        // console.log(s1);
+
+        // var s1 = "Ananaya";
+        // console.log(s1.search('n'));//search method will used for to check character in string
+
+        //    var s1 = "venkataramaiah";
+        //    var s2 = s1.slice(6)
+        //    console.log(s1);
+        //    console.log(s2);//slice megthod will used to values extracts a section of this string and returns it as a new string, without modifying the original string. 
+                           //slice will copy from the given index to last index.
+
+        //    var s1 = "venkataramaiahyeruva";
+        //    var s2 = s1.slice(6,13)//here we have given starting index and ending index
+        //    console.log(s1);
+        //    console.log(s2); 
+
+            // var s1 = "venkataramaiahyeruva";
+            // var s2 = s1.slice(6,3)//here we have given second arugemt is less than first argument, but slice method
+                                   //will expect second argument should be greater than first argument   
+            // console.log(s1);
+            // console.log(s2);
+
+
+            // var s1 = "venkataramaiahyeruva";
+            // var s2 = s1.slice(-6,-1)   
+            // console.log(s1);
+            // console.log(s2);
+
+            // var s1 = "venkataramaiahyeruva";
+            // var k = s1.split("a")//split method will used to divided the string based on the character. Split returns an array
+            // console.log(k);
+
+            // var s1 = "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima, eaque tenetur molestiae rem commodi neque ratione harum exercitationem alias laborum labore nulla, totam ea quae, impedit excepturi vitae quod vero?"
+            // var j = s1.split(" ")//empty space in between double quotes will divided the string into words in array form
+            // console.log(j);
+
+            // var s2 = "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima, eaque tenetur molestiae rem commodi neque ratione harum exercitationem alias laborum labore nulla, totam ea quae, impedit excepturi vitae quod vero?"
+            // var k = s2.split("")//without empty space in double quotes will divided the string into single charaters in array form
+            // console.log(k);
+
+            // var s3 = "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Minima, eaque tenetur molestiae rem commodi neque ratione harum exercitationem alias laborum labore nulla, totam ea quae, impedit excepturi vitae quod vero?"
+            // var l = s3.split()
+            // console.log(l);
+
+            var s4 = "venkataramaiahyeruva";
+            // var m = s4.substring(5, 7)
+            // var n = s4.substring(4)
+            // var o = s4.substring(8,4)
+            // console.log(0);
+            // console.log(n);
+            // console.log(m);
+
+            // var k = s4.substring(2,5)//this will give characters from 2nd index to index of 5
+            // var j = s4.substr(2,5)//this will five characters after the 2nd index
+            // console.log(k);
+            // console.log(j);
+
+            // var p = s4.substr(2, 8);
+            // var q = s4.substr(9)
+            // console.log(q);
+            // console.log(p);
+
+            // var r = s4.sub()
+            // console.log(r);
+
+            // var s = s4.sup()
+            // console.log(s);
+
+            // console.log(s4.toLowerCase());
+            // console.log(s4.toUpperCase());
+            // console.log(s4.toLocaleLowerCase());
+            // console.log(s4.toLocaleUpperCase());
+
+
+           var s5 = "     sudhakar     "
+           console.log(s5);
+           var k = s5.trim()//trim will remove empty space. But not able to remove the space in between string
+           console.log(k);
+           var j = s5.trimStart()//trimStart method will remove empty space before the string
+           console.log(j);
+           var l = s5.trimEnd()//trimEnd method will remove the empty space after the string
+           console.log(l);
+           var t = s5.trimLeft()//trimLeft method will remove the empty space left side of the string
+           console.log(t);
+           var y = s5.trimRight()//trimRight method will remove the empty space right side of the string
+           console.log(y);
+
+            
+
+
+
+
+
+        
+
+         //var ar = [10,20,42,27,99,57,59,47,16,55,19]
+        // ar.length=5;
+        // console.log(ar);//in array it will give index 4 values and length is 5
+
+        // var ar = [10,20,42,27,99,57,59,47,16,55,19]
+        // ar.length=0;
+        // console.log(ar);//if we give 0 the array values will not excute or print or remove all the array values
+         
+        //var k = ar.length-1;
+        // for (var i=0; i<=ar.length-1; i++){
+        //     ar.pop()
+        //     console.log(i);//this lines of code will work for removal of all the elements in array.
+        // }
+   
+   </script>
+</body>
+</html>
+
+<!-- Encpasulation: Binding the data into a single unit is called encapsulation
+ Difference between charAt and Square bracket notation: Bother are same other than empty string return when there is no allowed index
+  -->

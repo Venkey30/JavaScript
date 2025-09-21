@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="d2"></h1>
+    <!-- when we click on button time should change according to time zones -->
+    <!-- <button>USA</button>
+    <button>India</button>
+    <button>Japan</button>
+    <button>Dubai</button> Assignment-->
+    <script>
+        // var d = new Date();
+        // console.dir(d);
+        // document.getElementById("d2").innerText = d.getHours() +":"+ d.getMinutes() +":"+ d.getSeconds();
+        
+        setInterval(function(){
+            var d = new Date();
+            console.dir(d);
+            document.getElementById("d2").innerText = d.getHours() +":"+ d.getMinutes() +":"+ d.getSeconds();
+            
+        },1000)
+        
+        
+        //console.log(d);
+        // console.log(d.getDate());
+        // console.log(d.getMonth());
+        // console.log(d.getDay());
+        // console.log(d.getHours());
+        // console.log(d.getMinutes());
+        // console.log(d.getSeconds());
+        // console.log(d.getMilliseconds());
+        // console.log(d.getFullYear());
+        // console.log(d.getTimezoneOffset());
+        // console.log(d.getUTCDate());
+
+       // setTimeout(function(){ console.log("Hi")},1000)
+
+        // var i = 0
+        // setInterval(function(){
+        //     i = i+1;
+        //     console.log(i);
+        // }, 500)
+    </script>
+</body>
+</html>

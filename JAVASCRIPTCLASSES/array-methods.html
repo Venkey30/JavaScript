@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+/*         Examples for forEach Method 
+
+        var ar = [12,45,27,59,55,25];
+        console.log(ar);
+        ar.forEach(function(){
+            console.log("Hello Venkat")
+        })
+
+        var ar = [12,45,27,59,55,25];
+        //console.log(ar);
+        ar.forEach(function(a){//here a loki array first value vasthadhi
+            console.log("Hello Venkat",a);
+        })
+
+        var ar = [12,45,27,59,55,25];
+        //console.log(ar);
+        ar.forEach(function(a,j){//here a loki array value and j loki array index value vasthadhii
+            console.log("Hello Venkat",a,j);
+        })
+
+        var ar = [12,45,27,59,55,25];
+        ar.forEach(function(a){//by using forEach method we can print all the elements of array
+            console.log(a);
+        });
+
+        var ar = [12,45,27,59,55,25];
+        ar.forEach(function(a,j){
+            console.log(ar.at(-j -1));//here we can reverse the array elements from last to first
+        });
+
+*/        
+
+/*      Examples for reverse and toReversed methods
+
+        var ar = [12,45,27,59,55,25];
+        ar.reverse().forEach(function(a, j){//by using reverse method we can reverse the array of elements.but if we excute orginal array that will also change
+            console.log(a);
+        })
+        console.log(ar);
+
+         var ar = [12,45,27,59,55,25];
+        ar.toReversed().forEach(function(a, j){//by using reverse method we can reverse the array of elements.but if we excute orginal array that will not change
+            console.log(a);
+        })
+        console.log(ar);
+
+*/
+
+/*      Examples for map Method 
+
+==>Map returns an array which is created from the return valus of the call back function
+
+
+        var ar = [12,45,27,59,55,25];
+        console.log(ar);
+        ar.map(function(){
+            console.log("Hello");
+        })
+
+        var ar = [12,45,27,59,55,25];
+        console.log(ar);
+        ar.map(function(a){
+            console.log("Hello",a);
+        })
+
+        var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+        var x =ar.map(function(a,i){
+            console.log("Hello",a,i);    
+        })
+        console.log(x);
+
+        var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+        var x =ar.map(function(a,i){
+            console.log("Hello",a,i);
+            return 'venkat'
+        })
+        console.log(x);
+
+        var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+        var x =ar.map(function(a,i){
+            console.log("Hello",a,i);
+            return i;
+        })
+        console.log(x);
+
+
+      var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+      var x =ar.map(function(a,i){
+          if (a%2 === 0){  
+            return true;
+        }
+        else {
+            return false;
+        }
+    });
+
+    console.log(x);
+
+    
+      var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+      var x =ar.map(function(a,i){
+          if (a%2 === 0){  
+            return true;
+        }
+    });
+    console.log(x);
+*/
+ 
+/*     Examples for filter method 
+
+    var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+    ar.filter(function(){
+        console.log("Hello Venkat");
+    })
+    
+    var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+    ar.filter(function(a){
+        console.log("Hello Venkat",a);
+    })  
+    
+    var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+    ar.filter(function(a,i){
+        console.log("Hello Venkat",a,i);
+    })
+    
+    var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+    ar.filter(function(a,i){
+        return true;//if we return true, true return chesthunte aa time lo a lo eam value uante eam value pass avuthundho first argument ga aa value ni array loki petukuntadhi
+    }) 
+    
+    var ar = [12,45,27,59,55,25];
+        console.log(ar);
+
+    var d = ar.filter(function(a,i){
+            return true;
+    }) 
+    console.log(d);
+    
+    
+    var ar = [12,45,28,59,55,25,10];
+        console.log(ar);
+
+    var d = ar.filter(function(a,i){
+        if(i%2 === 0){
+            return true;
+        }
+    }) 
+    console.log(d);
+
+
+     var ar = [12,45,28,59,55,25,10];
+        console.log(ar);
+
+    var d = ar.filter(function(a,i){
+        if(a>30){
+            return true;
+        }
+        
+    }) 
+    console.log(d);
+    
+
+    var ar = [12,45,28,59,55,25,10];
+        console.log(ar);
+
+    var d = ar.filter(function(a,i){
+        if(a<30){
+            return true;
+        }
+        
+    }) 
+    console.log(d);
+*/
+ 
+ /* Examples for find method 
+
+    var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.find(function(a,i){//find method lo okasari true return chesthe next inka return cheyadhu
+            if(a>30){
+                return true;
+            }
+            
+        }) 
+        console.log(d);
+
+
+    var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.find(function(a,i){//find method lo okasari true return chesthe next inka return cheyadhu
+            if(a<30){
+                return true;
+            }
+            
+        }) 
+        console.log(d);    
+*/ 
+
+/*  Examples for every method 
+==> every  method true vachina prathi sari iterate chesthadhii call back function nunchi oka sari false vachindha every method stop avuthadhi
+
+     
+    var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.every(function(a,i){ 
+            if(a > 30){
+                return true;
+            }    
+        }) 
+        console.log(d);  
+    
+
+
+    var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.every(function(a,i){ 
+            if(a < 30){
+                return true;
+            }    
+        }) 
+        console.log(d);
+        
+*/ 
+
+/*    Examples for some method 
+
+     var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.some(function(a,i){ //some method call back function true return cheyagane apesthadhi
+            if(a > 30){
+                return true;
+            }    
+        }) 
+        console.log(d);
+
+
+        var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.some(function(a,i){ //some method call back function true return cheyagane apesthadhi
+            if(a < 30){
+                return true;
+            }    
+        }) 
+        console.log(d);
+*/
+
+/* Examples for findIndex method 
+
+        var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.findIndex(function(a,i){//findIndex method value index ni retrun chesthundhi
+            if(a > 30){
+                return true;
+            }    
+        }) 
+        console.log(d);
+
+
+        var ar = [12,45,28,59,55,25,10];
+            console.log(ar);
+
+        var d = ar.findIndex(function(a,i){//findIndex method value index ni retrun chesthundhi
+            if(a < 30){
+                return true;
+            }    
+        }) 
+        console.log(d);
+*/
+
+/* Examples for reduce method 
+
+        var ar = [12,15,28];
+            console.log(ar);
+
+        ar.reduce(function(a,b){
+            console.log(a,b);
+            return "venkat"
+        },0) 
+
+
+        var ar = [12,15,28];
+            console.log(ar);
+
+        var s = ar.reduce(function(a,b){
+            console.log(a,b);
+            return "venkat"
+        },0)
+        console.log(s);
+
+
+        var ar = [12,15,28,10,26];
+            console.log(ar);
+
+        var s = ar.reduce(function(a,b){
+            console.log(a,b);
+            return a+b
+        },0)
+        console.log(s);
+
+
+
+        var ar = [12,15,28,10,26];
+            console.log(ar);
+
+        var s = ar.reduce(function(a,b){
+            return a+b
+        })
+        console.log(s);
+
+*/
+
+/* Examples for sort method 
+
+        var ar = [12,15,28,10,222,49,20,8,25,6];
+            console.log(ar);
+
+        ar.sort()
+        console.log(ar) ; 
+        
+        
+         var ar = [12,15,28,10,222,49,20,8,25,6];
+            console.log(ar);
+
+             ar.sort(function(a,b){//we must write syntax like this for sort method
+                if(a>b){return 1}
+                else{return -1}
+             });
+             console.log(ar) ; 
+
+
+        var ar = [12,15,28,10,222,49,20,8,25,6];
+            console.log(ar);
+
+             ar.sort(function(a,b){//we must write syntax like this for sort method
+                if(a>b){return -1}
+                else{return 1}
+             });
+             console.log(ar) ;      
+
+
+             var ar = [12,15,28,10,222,49,20,8,25,6];
+            console.log(ar);
+
+             ar.sort(function(a,b){//we must write syntax like this for sort method
+                if(a<b){return 1}
+                else{return -1}
+             });
+             console.log(ar) ; 
+
+
+             var ar = [12,15,28,10,222,49,20,8,25,6];
+            console.log(ar);
+
+             ar.sort(function(a,b){//we must write syntax like this for sort method
+                if(a<b){return -1}
+                else{return 1}
+             });
+             console.log(ar) ; 
+*/
+
+/* Examples for toSorted method 
+
+     var ar = [12,15,28,10,222,49,20,8,25,6];
+            console.log(ar);
+
+     var br = ar.toSorted(function(a,b){//toSorted method will not modify orginal array. But it returns sorted array
+                if(a > b){return 1}
+                else{return -1}
+             });
+             console.log(ar);
+             console.log(br); 
+*/
+
+        // var br = [11,22,33,44];
+        // br.forEach(function(){console.log("Hello")})
+
+
+    </script>
+</body>
+</html>
+
+<!-- 
+Encpsulation: Binding the data into single unit or wrapping the data into single unit is called encapsulation
+forEach: forEach is iterating the elements
+
+-->

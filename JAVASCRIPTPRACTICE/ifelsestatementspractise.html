@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+//1.
+        // let x;
+        // if(x)
+        // {
+        // console.log("hi");
+        // }else{
+        // console.log("how are you");
+        // }
+
+        //in this code we not declare a variable x using let, but it does not assign any value of it.
+        // so the value of x is undefined. so undefined is falsy value. it will excute else statement.
+
+ //2
+        // let x=1;
+        // if(x++){
+        //     console.log("true");
+        // }  else if(x==1)
+        // {
+        //     console.log("false");
+        // }    
+        
+        //In this lines of code initilizes the variable x with the value. here ++ operator will do the post increment
+        // before that the x value is 1 so its true and after postincrement the values of x is 2. so the condition
+        //is true and it will excute first statement.
+
+//3
+
+    // let x=5;
+    // if(x=4)
+    // {
+    //     console.log("hello")
+    // }else{
+    //     console.log("great");
+    // }
+    
+// In this lines of code = operator will do the assignment action. for variable x sets the value is 4.
+// the value is truty value so it will excute first statement.
+
+//4  
+
+    // let x=5;
+    // if(x==4)
+    // {
+    //     console.log("hello")
+    // }else{
+    //     console.log("great");
+    // }
+// here == operator will typecast and checks the equality of values.
+// so the values are not equal. so it will excute else block statement
+
+//5
+
+    // let x=5;
+    // if(x=0)
+    // {
+    //     console.log("hello")
+    // }else{
+    //     console.log("great");
+    // }
+
+    //here for = operator will do assignment action it will assign x value as 0.
+    // 0 is falsy value so it will excute the else block statement.
+//6
+
+    //  let x=5;
+    //  if(x=="5"){
+    //     console.log("hello");
+    //  }else{
+    //     console.log("great");
+    //  }
+     // here == operator will typecast and checks the equality. if both values are equal so the 
+     //condition is true then it excute first statement.
+
+
+//7     
+
+    // let x=5;
+    // if(x==="5"){
+    //     console.log("hello");
+    // }else{
+    //     console.log("great");
+    // }
+    //=== operator simply checks the euality of two values, if both values not equal condition is false
+    //so here second statement will excute
+
+//8
+
+    // let x;
+    // if(x){
+    //     console.log("hello");
+    // }else{
+    //     console.log("great");
+    // }
+
+    //in this code we not declare a variable x using let, but it does not assign any value of it.
+        // so the value of x is undefined. so undefined is falsy value. it will excute else statement.
+
+//9
+
+    //  let x=null;
+    //  if(x){
+    //     console.log("hello");
+    //  }else{
+    //     console.log("great");
+    //  }
+//here the variable x value is null. null is falsy value so the condition is false.
+//so it will excute second statement.
+
+//10
+     
+    //  let x=false;
+    //  if(x){
+    //     console.log("hello");
+    //  }else{
+    //     console.log("great");
+    //  }
+
+   //here the variable x value is false. false is falsy value so the condition is false.
+    //so it will excute second statement.
+
+//11
+
+    // let x=NaN;
+    //  if(x){
+    //     console.log("hello");
+    //  }else{
+    //     console.log("great");
+    //  }
+     //here the variable x value is NaN. NaN is falsy value so the condition is false.
+    //so it will excute second statement.
+
+//12
+
+    // let x="";
+    //  if(x){
+    //     console.log("hello");
+    //  }else{
+    //     console.log("great");
+    //  }
+         //here the variable x value is ""(empty string). Empty string is falsy value so the condition is false.
+    //so it will excute second statement.
+
+//13
+
+    // let x = " ";
+    //   if(x)
+    //   {
+    //     console.log("hello");
+    //   }
+    //   else{
+    //     console.log("great");
+    //   }
+
+      //here the x value is initilise with empty string that contains a single space. It looks empty but its 
+      // empty string with one white space character
+      // so the empty string contains space is truty value. So the condition is true and it will excute first statement
+
+ //14      
+
+    //  let x=10+10;
+    //  if(x){
+    //     console.log("hello");
+    //  }else{
+    //     console.log("great");
+    //  }
+
+     //here + operator will do the addition operation. so the value of x is 20. the value is truthy so 
+     //the condition is true and it will excute first statement
+
+//15
+
+    // let x={};
+    // if(x){
+    //     console.log("hi");
+    // }else{
+    //     console.log("great");
+    // }
+
+//here the value of x is empty object{}. empty object is truthy values. so the condition is true
+//it will excute first statement. 
+
+//16
+
+    // var a = 10;
+    //     if(a!=10){
+    //         console.log("hello");
+    //     }
+    //     else{
+    //         console.log("Hi");
+    //     }
+//here the value of variable is 10 and in condition we write like 10!=10 the condition is false.
+//so it will excute second satement.
+
+//17
+
+    //  var a=10;
+    //  if(a){
+    //     console.log("hello");
+    //  }else{
+    //     console.log("Hi")
+    //  }
+     // the value variable is true and condition also true. so it will excute first statement
+
+//18
+
+    //  var x=10;
+    //  if(x!=="8"){
+    //     console.log("hello world");
+    //  }else{
+    //     console.log("good")
+    //  }
+//x = 10: You declare a variable x and assign it the number 10.
+//x !== "8": This checks strict inequality between x (a number) and "8" (a string). 
+// Since 10 is not equal to the string "8", the condition is true.
+
+//19
+    
+    // var x=0;
+    // if(!x){
+    //     console.log("hello world");
+    // }else{
+    //     console.log("great");
+    // }
+
+    //here initilise of x is 0 and 0 is falsy value. in condition we used !(not) operator.
+    //so the !(not) operator will change the value from falsy to truty. so the condition is true 
+    //it will excute the first statement.
+
+//20
+
+    // var x = 0;
+    // if(x){
+    //     console.log("hello world");
+    // }
+    // else{
+    //     console.log("great");;
+    // }
+
+    // the variable value is 0 since 0 is falsy value so the condition is false.
+    //it will excute second statement.
+
+//21
+
+    //  var a = 'hello';
+    // if(a){
+    //     console.log("eduploy");
+    // }
+    // else{
+    //     console.log("good");;
+    // }
+// the value variable is truthy value. so the codition is true. it will excute first statement.
+
+//22
+
+    // var a = 5;
+    //     var b = 6;
+    //     if(a>b){
+    //       console.log("hello");
+    //     }
+    //    else{
+    //     console.log("How are you");
+    //    }
+// the condition is false so it will excute second statement.
+
+//23
+
+    //  var a = 5;
+    //     var b = 6;
+    //     if(a<b){
+    //         console.log("hello");
+    //     }
+    //    else{
+    //     console.log("How are you");
+    //    }
+//the condition is true so it will excute first statement.
+
+
+//24
+
+    // var a = 5;
+    //     var b = 10;
+    //     if(a>b){
+    //         console.log("hello");
+    //     }
+    //    else{
+    //     console.log("How are you");
+    //    };
+// the condition is false so it will excute second statement.
+
+//25
+    
+    //     var a = 5;
+    //     var b = 10;
+    //     if(a<b){
+    //         console.log("hello");
+    //     }
+    //    else{
+    //     console.log("How are you");
+    //    }
+//the condition is true so it will excute first statement.
+
+//26
+    
+    //     var a = 5;
+    //     var b = 10;
+    //     if(a>=b){
+    //         console.log("hello");
+    //     }
+    //    else{
+    //     console.log("How are you");
+    //    }
+//the condition is false so it will excute second statement.
+
+//27
+
+    //     var a = 15;
+    //     var b = 10;
+    //     if(a>=b){
+    //         console.log("hello");
+    //     }
+    //    else{
+    //     console.log("How are you");
+    //    };
+//the condition is true so it will excute first statement.
+
+//28
+    
+    //     var a = 5;
+    //     var b = 10;
+
+    //     if(a<=b){
+    //         console.log("hello");
+    //     }
+    //    else{
+    //     console.log("How are you");
+    //    }
+//the condition is true so it will excute first statement.
+
+
+//29
+
+    //     var a = 25;
+    //     var b = 10;
+    //     if(a<=b){
+    //         console.log("hello")
+    //     }
+    //    else{
+    //     console.log("How are you")
+    //    }; 
+
+//the condition is false so it will excute second statement.
+
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #d1{
+            width: 100%;
+            height: 50px;
+            background-color: yellow;
+            position: sticky;
+            top: 0px;
+        }
+
+        /* Reset and basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* Header */
+.header {
+  background-color: #222;
+  color: #fff;
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #ccc;
+  margin-top: 0.5rem;
+}
+
+/* Main Content */
+.main-content {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.main-content section {
+  margin-bottom: 2rem;
+}
+
+h2 {
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+ul {
+  list-style: disc inside;
+  padding-left: 1rem;
+}
+
+/* CTA Button */
+.cta button {
+  background-color: #007BFF;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.cta button:hover {
+  background-color: #0056b3;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #222;
+  color: white;
+  margin-top: 2rem;
+}
+
+.projects h2 {
+  margin-bottom: 1rem;
+}
+
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.project-card {
+  flex: 1 1 250px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+  margin-bottom: 0.5rem;
+  color: #007BFF;
+}
+
+
+    </style>
+</head>
+<body>
+    <div id="d1" style="font-size: 40px; text-decoration: #222; text-align: center; text-decoration: solid;">Edupoly Institute Code Your Career </div>
+
+
+    <header class="header">
+    <h1>Introduction to Web Development</h1>
+    <p class="subtitle">Build your first website using HTML, CSS, and JavaScript</p>
+  </header>
+
+  <main class="main-content">
+    <section class="course-overview">
+      <h2>Course Overview</h2>
+      <p>In this 6-week course, you will learn the fundamentals of modern web development. By the end, you’ll be able to build and deploy a basic website from scratch.</p>
+    </section>
+
+    <section class="instructor">
+      <h2>Instructor</h2>
+      <p><strong>Jane Doe</strong> – Full-stack developer with 10+ years of experience in teaching and building web applications.</p>
+    </section>
+
+    <section class="modules">
+      <h2>Modules</h2>
+      <ul>
+        <li>Week 1: HTML Basics</li>
+        <li>Week 2: CSS Fundamentals</li>
+        <li>Week 3: Responsive Design</li>
+        <li>Week 4: JavaScript Essentials</li>
+        <li>Week 5: Project: Build a Portfolio Website</li>
+        <li>Week 6: Deployment & Hosting</li>
+      </ul>
+    </section>
+
+    <section class="projects">
+  <h2>Projects You'll Build</h2>
+  <div class="project-list">
+    <div class="project-card">
+      <h3>Personal Portfolio</h3>
+      <p>Create a personal website to showcase your skills and projects.</p>
+    </div>
+    <div class="project-card">
+      <h3>Landing Page</h3>
+      <p>Design a modern landing page using responsive layout techniques.</p>
+    </div>
+    <div class="project-card">
+      <h3>Interactive Quiz</h3>
+      <p>Build a JavaScript-powered quiz app with dynamic feedback.</p>
+    </div>
+  </div>
+</section>
+
+
+    <section class="cta">
+      <button onclick="alert('Enrollment feature coming soon!')">Enroll Now</button>
+    </section>
+  </main>
+
+  
+
+  <footer class="footer">
+    <p>© 2025 WebDev Academy</p>
+  </footer>
+</body>
+</html>

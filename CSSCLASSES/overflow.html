@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #d1{
+            width: 400px;
+            height: 400px;
+            border: 5px solid red;
+            overflow: hidden;
+            
+           /* overflow: hidden;*/ /* Hides content that overflows the box */
+           /*  overflow: scroll; */ /* Adds scrollbars if content overflows */
+            /* overflow: auto; */ /* Adds scrollbars only when necessary */
+        }
+        #d1 img {
+            width: 100%;
+            height: 120%; 
+            transition: 2.5s;
+            /* transform: translate(-50%, -50%); */
+            transform: translateY(-20px);
+            
+           
+        }
+        #d1 img:hover {
+           /*  transform: scale(1.1, 1.1); */
+            /* width: 110%;
+            height: 110%; */
+            transform: rotateY(180deg);
+            transform: rotateX(180deg);
+
+        }
+
+         #t2 {
+            width: 100%;
+            overflow: scroll;
+        } 
+
+        #dd{
+            width: 400px;
+            height: 200px;
+            background: linear-gradient(to right, rgb(71, 15, 228), rgb(243, 29, 243));
+        }
+        #ff{
+            width: 400px;
+            height: 200px;
+            background: radial-gradient(circle, red, yellow);
+        }
+    </style>
+</head>
+<body>
+    <div id="ff"></div>
+    <br><br>
+
+    <div id="dd"></div>
+<br><br>
+    <div id="d1">
+        <img src="https://media.gettyimages.com/id/957306042/photo/portr%C3%A4taufnahme-der-weltmeisterin-marita-koch-beim-training-in-der-laufhalle-des-sc-empor.jpg?s=612x612&w=gi&k=20&c=yeR5BgPZhTlcIVwcMeO8LV8ZgCRuqo2dNlT8zF2Pz2c=" alt="">
+    </div>
+    
+   <div id="t2">
+
+     <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>S No</th>
+                <th>Roll Number</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Gender</th>
+                <th>Class</th>
+                <th>Section</th>
+                <th>Maths</th>
+                <th>Science</th>
+                <th>English</th>
+                <th>Social Studies</th>
+                <th>Computer</th>
+                <th>Attendance (%)</th>
+                <th>Grade</th>
+                <th>Remarks</th>
+                <th>Father's Name</th>
+                <th>Mother's Name</th>
+                <th>Address</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Date of Birth</th>
+                <th>Admission Date</th>
+                <th>Blood Group</th>
+                <th>Nationality</th>
+                <th>Extra Curricular</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td><td>101</td><td>Alice Smith</td><td>14</td><td>F</td><td>9</td><td>A</td><td>88</td><td>92</td><td>85</td><td>90</td><td>95</td><td>98</td><td>A</td><td>Excellent</td>
+                <td>John Smith</td><td>Mary Smith</td><td>123 Main St</td><td>1234567890</td><td>alice@example.com</td><td>2010-05-01</td><td>2020-06-15</td><td>A+</td><td>Indian</td><td>Basketball</td>
+            </tr>
+            <tr>
+                <td>2</td><td>102</td><td>Bob Johnson</td><td>15</td><td>M</td><td>9</td><td>B</td><td>78</td><td>80</td><td>75</td><td>82</td><td>85</td><td>95</td><td>B</td><td>Good</td>
+                <td>Robert Johnson</td><td>Linda Johnson</td><td>456 Oak St</td><td>2345678901</td><td>bob@example.com</td><td>2009-08-12</td><td>2020-06-15</td><td>B+</td><td>Indian</td><td>Football</td>
+            </tr>
+            <tr>
+                <td>3</td><td>103</td><td>Carol Lee</td><td>14</td><td>F</td><td>9</td><td>A</td><td>90</td><td>94</td><td>89</td><td>93</td><td>97</td><td>99</td><td>A+</td><td>Outstanding</td>
+                <td>David Lee</td><td>Susan Lee</td><td>789 Pine St</td><td>3456789012</td><td>carol@example.com</td><td>2010-02-20</td><td>2020-06-15</td><td>O+</td><td>Indian</td><td>Music</td>
+            </tr>
+            <tr>
+                <td>4</td><td>104</td><td>David Kim</td><td>15</td><td>M</td><td>9</td><td>C</td><td>65</td><td>70</td><td>68</td><td>72</td><td>75</td><td>90</td><td>C</td><td>Needs Improvement</td>
+                <td>Michael Kim</td><td>Grace Kim</td><td>321 Maple St</td><td>4567890123</td><td>david@example.com</td><td>2009-11-05</td><td>2020-06-15</td><td>AB+</td><td>Indian</td><td>Art</td>
+            </tr>
+            <tr>
+                <td>5</td><td>105</td><td>Eva Brown</td><td>14</td><td>F</td><td>9</td><td>B</td><td>85</td><td>88</td><td>84</td><td>87</td><td>90</td><td>97</td><td>A</td><td>Very Good</td>
+                <td>James Brown</td><td>Patricia Brown</td><td>654 Cedar St</td><td>5678901234</td><td>eva@example.com</td><td>2010-07-18</td><td>2020-06-15</td><td>B-</td><td>Indian</td><td>Dancing</td>
+            </tr>
+            <tr>
+                <td>6</td><td>106</td><td>Frank White</td><td>15</td><td>M</td><td>9</td><td>A</td><td>80</td><td>82</td><td>78</td><td>85</td><td>88</td><td>96</td><td>B+</td><td>Good</td>
+                <td>William White</td><td>Barbara White</td><td>987 Spruce St</td><td>6789012345</td><td>frank@example.com</td><td>2009-03-22</td><td>2020-06-15</td><td>A-</td><td>Indian</td><td>Chess</td>
+            </tr>
+            <tr>
+                <td>7</td><td>107</td><td>Grace Green</td><td>14</td><td>F</td><td>9</td><td>C</td><td>70</td><td>75</td><td>72</td><td>78</td><td>80</td><td>92</td><td>B</td><td>Average</td>
+                <td>Charles Green</td><td>Jennifer Green</td><td>159 Willow St</td><td>7890123456</td><td>grace@example.com</td><td>2010-10-30</td><td>2020-06-15</td><td>O-</td><td>Indian</td><td>Drama</td>
+            </tr>
+            <tr>
+                <td>8</td><td>108</td><td>Henry Black</td><td>15</td><td>M</td><td>9</td><td>B</td><td>82</td><td>85</td><td>80</td><td>86</td><td>89</td><td>94</td><td>B+</td><td>Good</td>
+                <td>Edward Black</td><td>Elizabeth Black</td><td>753 Birch St</td><td>8901234567</td><td>henry@example.com</td><td>2009-06-14</td><td>2020-06-15</td><td>AB-</td><td>Indian</td><td>Swimming</td>
+            </tr>
+            <tr>
+                <td>9</td><td>109</td><td>Ivy Young</td><td>14</td><td>F</td><td>9</td><td>A</td><td>95</td><td>98</td><td>94</td><td>97</td><td>99</td><td>100</td><td>A+</td><td>Outstanding</td>
+                <td>George Young</td><td>Helen Young</td><td>852 Elm St</td><td>9012345678</td><td>ivy@example.com</td><td>2010-01-25</td><td>2020-06-15</td><td>A+</td><td>Indian</td><td>Debate</td>
+            </tr>
+            <tr>
+                <td>10</td><td>110</td><td>Jack Hall</td><td>15</td><td>M</td><td>9</td><td>C</td><td>60</td><td>65</td><td>62</td><td>68</td><td>70</td><td>88</td><td>C</td><td>Needs Improvement</td>
+                <td>Henry Hall</td><td>Laura Hall</td><td>951 Poplar St</td><td>9123456780</td><td>jack@example.com</td><td>2009-12-09</td><td>2020-06-15</td><td>B+</td><td>Indian</td><td>Quiz</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+   </div>
+
+   <!-- 20 headers and 3 paragraphs each -->
+   
+<h1>Header 1</h1>
+<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque euismod, nisi eu consectetur cursus, nisl erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 2</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 3</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 4</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 5</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 6</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 7</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 8</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 9</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 10</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 11</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 12</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 13</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 14</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 15</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 16</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 17</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 18</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+
+<h1>Header 19</h1>
+<p>Phasellus euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Morbi non urna nec sapien cursus dictum. Etiam euismod, urna eu tincidunt cursus, nisi erat dictum enim.</p>
+<p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+
+<h1>Header 20</h1>
+<p>Aliquam erat volutpat. Suspendisse potenti. Nullam ac urna eu felis dapibus condimentum sit amet a augue.</p>
+<p>Curabitur euismod, nisi eu consectetur cursus, nisl erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+<p>Praesent euismod, urna eu tincidunt cursus, nisi erat dictum enim, euismod cursus nisi erat dictum enim.</p>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>50 HTML Elements</title>
+</head>
+<body>
+
+  <!-- 10 h1 elements -->
+  <h1 class="header-title-1" id="header1">Header Title 1</h1>
+  <h1 class="header-title-2" id="header2">Header Title 2</h1>
+  <h1 class="header-title-3" id="header3">Header Title 3</h1>
+  <h1 class="header-title-4" id="header4">Header Title 4</h1>
+  <h1 class="header-title-5" id="header5">Header Title 5</h1>
+  <h1 class="header-title-6" id="header6">Header Title 6</h1>
+  <h1 class="header-title-7" id="header7">Header Title 7</h1>
+  <h1 class="header-title-8" id="header8">Header Title 8</h1>
+  <h1 class="header-title-9" id="header9">Header Title 9</h1>
+  <h1 class="header-title-10" id="header10">Header Title 10</h1>
+
+  <!-- 10 h2 elements -->
+  <h2 class="subheader" id="subheader1">Subheader 1</h2>
+  <h2 class="subheader" id="subheader2">Subheader 2</h2>
+  <h2 class="subheader" id="subheader3">Subheader 3</h2>
+  <h2 class="subheader" id="subheader4">Subheader 4</h2>
+  <h2 class="subheader" id="subheader5">Subheader 5</h2>
+  <h2 class="subheader" id="subheader6">Subheader 6</h2>
+  <h2 class="subheader" id="subheader7">Subheader 7</h2>
+  <h2 class="subheader" id="subheader8">Subheader 8</h2>
+  <h2 class="subheader" id="subheader9">Subheader 9</h2>
+  <h2 class="subheader" id="subheader10">Subheader 10</h2>
+
+  <!-- 15 p elements -->
+  <p class="paragraph-1" id="para1">This is paragraph 1.</p>
+  <p class="paragraph-2" id="para2">This is paragraph 2.</p>
+  <p class="paragraph-3" id="para3">This is paragraph 3.</p>
+  <p class="paragraph-4" id="para4">This is paragraph 4.</p>
+  <p class="paragraph-5" id="para5">This is paragraph 5.</p>
+  <p class="paragraph-6" id="para6">This is paragraph 6.</p>
+  <p class="paragraph-7" id="para7">This is paragraph 7.</p>
+  <p class="paragraph-8" id="para8">This is paragraph 8.</p>
+  <p class="paragraph-9" id="para9">This is paragraph 9.</p>
+  <p class="paragraph-10" id="para10">This is paragraph 10.</p>
+  <p class="paragraph-11" id="para11">This is paragraph 11.</p>
+  <p class="paragraph-12" id="para12">This is paragraph 12.</p>
+  <p class="paragraph-13" id="para13">This is paragraph 13.</p>
+  <p class="paragraph-14" id="para14">This is paragraph 14.</p>
+  <p class="paragraph-15" id="para15">This is paragraph 15.</p>
+
+  <!-- 15 div elements -->
+  <div class="box-1" id="box1">Div Box 1</div>
+  <div class="box-2" id="box2">Div Box 2</div>
+  <div class="box-3" id="box3">Div Box 3</div>
+  <div class="box-4" id="box4">Div Box 4</div>
+  <div class="box-5" id="box5">Div Box 5</div>
+  <div class="box-6" id="box6">Div Box 6</div>
+  <div class="box-7" id="box7">Div Box 7</div>
+  <div class="box-8" id="box8">Div Box 8</div>
+  <div class="box-9" id="box9">Div Box 9</div>
+  <div class="box-10" id="box10">Div Box 10</div>
+  <div class="box-11" id="box11">Div Box 11</div>
+  <div class="box-12" id="box12">Div Box 12</div>
+  <div class="box-13" id="box13">Div Box 13</div>
+  <div class="box-14" id="box14">Div Box 14</div>
+  <div class="box-15" id="box15">Div Box 15</div>
+
+  <script>
+
+    // var x = document.getElementsByTagName("h1")
+    // console.log(x);
+
+    // var y = document.getElementsByClassName("subheader")
+    // console.log(y);
+
+
+    var z = document.querySelectorAll("h1")
+    console.log(z);
+
+    // z[0].style.color = "red";
+    // z[1].style.color = "green";
+    // z[2].style.color = "blue";
+
+    for (i=0; i<=z.length-1; i++){
+        z[i].style.color = "red"
+    }
+
+    z.forEach(function(el){
+        el.style.backgroundColor = "lightblue"
+        el.style.padding = "20px"
+        el.style.textAlign = "center"
+    })
+
+    // var w = document.querySelectorAll("div")
+    // console.log(w);
+
+    // var a = document.querySelectorAll(".subheader")
+    // console.log(a);
+
+    // var b = document.getElementById("header1")
+    // console.log(b);
+
+    // var c = document.querySelector("#header1")
+    // console.log(c);
+
+    // var d = document.querySelector(".subheader")
+    // console.log(d);
+
+
+
+  </script>
+
+</body>
+</html>

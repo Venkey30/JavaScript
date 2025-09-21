@@ -1,0 +1,22 @@
+     h2{
+            color: brown;
+
+        }
+
+    .mygreen{
+            color: rgb(3, 116, 28);
+        }
+
+    #d1 {
+            color: blueviolet;
+        }
+    h1{
+            background-color: aqua;
+        }
+    h2{
+            background-color: pink;
+        }
+    h3{
+        color: yellowgreen;
+        background-color: rgb(241, 78, 78);
+    }    
